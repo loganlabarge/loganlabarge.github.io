@@ -8,11 +8,11 @@ Plain HTML and CSS: no build step, no frameworks, no web fonts, no paid services
 | File | Purpose |
 |---|---|
 | `index.html` | The personal page: content, SEO tags, Open Graph tags, JSON-LD structured data |
-| `amator-fortuna/index.html` | The official Amator Fortuna game page (about, features, developer, news, press fact sheet) |
+| `amator-fortuna/index.html` | The official Amator game page (about, features, developer, news, press fact sheet) |
 | `amator-fortuna/feed.xml` | Atom news feed for the game page's announcements |
 | `assets/styles.css` | Styles (light and dark mode, mobile layout; the game page's dark theme is under `.game`) |
-| `assets/og-image.png`, `og-amator-fortuna.png` | 1200x630 cards shown when each page's link is shared |
-| `assets/favicon*`, `apple-touch-icon*.png` | Browser and phone icons (`-af` = the game page's) |
+| `assets/og-image.png`, `og-amator.png` | 1200x630 cards shown when each page's link is shared |
+| `assets/favicon*`, `apple-touch-icon*.png` | Browser and phone icons (`-amator` = the game page's) |
 | `robots.txt` | Lets every crawler in (search engines and AI search) and points to the sitemap |
 | `sitemap.xml` | The page list for Google and Bing; update `<lastmod>` when the content changes |
 | `404.html` | "Page not found" page |

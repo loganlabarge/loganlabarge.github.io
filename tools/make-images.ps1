@@ -75,13 +75,12 @@ foreach ($c in @(@(0,0,0,'s'), @(1,0,0,'s'), @(0,1,0,'s'), @(0,0,1,'g'), @(2,0,0
 }
 
 $g.DrawString('A GAME BY MONK HIGH GAMES', (New-Object System.Drawing.Font('Segoe UI Semibold', 24, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)), (New-Object System.Drawing.SolidBrush $gold), 96, 150)
-$g.DrawString('Amator', (Get-Serif 112 'Bold'), (New-Object System.Drawing.SolidBrush $white), 84, 190)
-$g.DrawString('Fortuna', (Get-Serif 112 'Bold'), (New-Object System.Drawing.SolidBrush $white), 84, 310)
-$g.DrawString(('Voxel RPG  {0}  First-person shooter  {0}  Integrated AI' -f [char]0x00B7), (New-Object System.Drawing.Font('Segoe UI', 28, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)), (New-Object System.Drawing.SolidBrush $muted), 96, 450)
-$g.DrawString("$Url/amator-fortuna", (New-Object System.Drawing.Font('Segoe UI Semibold', 26, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)), (New-Object System.Drawing.SolidBrush $gold), 96, 530)
+$g.DrawString('Amator', (Get-Serif 124 'Bold'), (New-Object System.Drawing.SolidBrush $white), 84, 190)
+$g.DrawString('Single-player fantasy sandbox RPG', (New-Object System.Drawing.Font('Segoe UI', 28, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)), (New-Object System.Drawing.SolidBrush $muted), 96, 372)
+$g.DrawString($Url, (New-Object System.Drawing.Font('Segoe UI Semibold', 26, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)), (New-Object System.Drawing.SolidBrush $gold), 96, 530)
 
 $g.Dispose()
-$bmp.Save((Join-Path $assets 'og-amator-fortuna.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp.Save((Join-Path $assets 'og-amator.png'), [System.Drawing.Imaging.ImageFormat]::Png)
 $bmp.Dispose()
 
 # ---- Square monogram icons ----
@@ -107,7 +106,7 @@ function Save-Icon([int]$size, [string]$file, [string]$text = 'LL', $bg = $navy,
 }
 Save-Icon 32 'favicon-32.png'
 Save-Icon 180 'apple-touch-icon.png'
-Save-Icon 32 'favicon-af-32.png' 'AF' $night $gold
-Save-Icon 180 'apple-touch-icon-af.png' 'AF' $night $gold
+Save-Icon 32 'favicon-amator-32.png' 'A' $night $gold
+Save-Icon 180 'apple-touch-icon-amator.png' 'A' $night $gold
 
-Write-Output "Wrote og-image.png, og-amator-fortuna.png and the LL / AF icons to $assets"
+Write-Output "Wrote og-image.png, og-amator.png and the LL / A icons to $assets"
