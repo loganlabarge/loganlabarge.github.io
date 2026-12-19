@@ -327,3 +327,14 @@ ul.draft::before { display: block; width: max-content; margin: 0 0 .4rem -1.25re
   .section-feature h2, .section-feature h3, .section-feature p, .feature-list { color: inherit; }
   .feature-card { background: none; border-color: #ccc; }
 }
+
+/* Profile portrait: preserve the full photograph, including the graduation stole. */
+.hero-with-portrait { display: grid; grid-template-columns: minmax(0, 1fr) minmax(13rem, 17rem); align-items: center; gap: clamp(1.5rem, 4vw, 3rem); }
+.hero-copy { min-width: 0; }
+.hero-portrait { margin: 0; width: 100%; max-width: 17rem; justify-self: end; }
+.hero-portrait img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); }
+.hero-portrait figcaption { color: var(--text-muted); font-size: .85rem; text-align: center; margin-top: .5rem; }
+@media (max-width: 680px) {
+  .hero-with-portrait { grid-template-columns: minmax(0, 1fr); }
+  .hero-portrait { justify-self: start; max-width: 15rem; }
+}
